@@ -26,8 +26,6 @@ Here are the datasheets for the main components on the board:
 
 <img src="Images/PCB-Dimensions.png.png" alt="PCB Dimensions" width="900">
 
-<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="900">
-
 ## PCB 3D View
 
 <img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="900">
