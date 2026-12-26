@@ -36,3 +36,9 @@ Here are the datasheets for the main components on the board:
 
 <img src="Images/PCB-Isometric_view.png.png" alt="PCB Isometric View" width="900">
 
+## PCB Pinouts
+
+<img src="Images/PCB-Pinouts.png.png" alt="PCB Isometric View" width="900">
+
+
+
