@@ -60,6 +60,22 @@ Here are the datasheets for the main components on the board:
 
 <br>
 
+## How to program the board?
+
+Since the board lacks a USB port, it must be programmed via ICSP. This means it does not require a bootloader.
+
+1. Use an Arduino Uno as the programmer. Connect it to your computer and open the Arduino IDE. Go to **Tools > Board** and select **Arduino Uno**. Also set the correct **Port**.
+2. From **File > Examples > 11.ArduinoISP**, open and upload the **ArduinoISP** sketch to the Uno.
+3. Select **Tools > Programmer > Arduino as ISP**.
+4. Use jumper wires to connect the ICSP headers of the Arduino Uno and the Battery Module.
+
+> [!WARNING]
+> Refer to the pinout above! The ICSP header on the Battery Module is not identical to the one on the Uno. Also, connect the **RESET** pin of the Battery Module to **pin 10** of the Arduino Uno.
+
+5. With the Battery Module connected via ICSP, you can upload your code.
+
+> [!WARNING]
+> Do not use the regular **Upload** button. Instead, go to **Sketch > Upload Using Programmer** (or use `Ctrl+Shift+U`).
 
 
 
