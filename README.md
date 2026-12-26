@@ -60,6 +60,6 @@ Here are the datasheets for the main components on the board:
 
 <br>
 
-<img src="Images/PCB-Pinouts.png.png" alt="PCB Pinouts" width="700">
+
 
 
