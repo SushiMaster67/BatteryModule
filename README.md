@@ -40,5 +40,26 @@ Here are the datasheets for the main components on the board:
 
 <img src="Images/PCB-Pinouts.png.png" alt="PCB Isometric View" width="900">
 
+## PCB Pinouts (Top view)
+
+### Display
+| | | | |
+| :---: | :---: | :---: | :---: |
+| **GND** | **+5V** | **SDA** | **SCL** |
+
+### UART
+| | | | |
+| :---: | :---: | :---: | :---: |
+| **TX** | **RX** | **GND** | **+5V** |
+
+### ICSP
+| | | |
+| :---: | :---: | :---: |
+| **GND** | **MOSI** | **+5V** |
+| **RESET** | **SCK** | **MISO** |
+
+<br>
+
+<img src="Images/PCB-Pinouts.png.png" alt="PCB Pinouts" width="700">
 
 
