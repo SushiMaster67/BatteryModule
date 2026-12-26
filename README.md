@@ -8,7 +8,7 @@ The board also includes an ATMEGA328P-AU microcontroller (Arduino Uno compatible
 
 ## Schematic
 
-The board schematic in PDF is [here](schematic.pdf).
+The board schematic in PDF is [here](./Battery_schematic.pdf.png).
 
 ## Datasheets
 
