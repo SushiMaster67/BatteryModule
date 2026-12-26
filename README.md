@@ -20,4 +20,27 @@ Here are the datasheets for the main components on the board:
 
 ## PCB Layout
 
-![PCB Layout](Images/PCB_traces.png)
+<img src="Images/PCB-Traces.png.png" alt="PCB Traces" width="700">
+
+
+### Widok z góry (Top View)
+<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="700">
+
+### Widok z dołu (Bottom View)
+<img src="Images/PCB-Bottom_view.png.png" alt="PCB Bottom View" width="700">
+
+### Ścieżki (PCB Layout / Traces)
+<img src="Images/PCB-Traces.png.png" alt="PCB Traces" width="700">
+
+### Widok izometryczny (Isometric View)
+<img src="Images/PCB-Isometric_view.png.png" alt="PCB Isometric View" width="700">
+
+### Widok z boku (Side View)
+<img src="Images/PCB-Side_view.png.png" alt="PCB Side View" width="700">
+
+### Wyprowadzenia (Pinouts)
+<img src="Images/PCB-Pinouts.png.png" alt="PCB Pinouts" width="700">
+
+### Wymiary (Dimensions)
+<img src="Images/PCB-Dimensions.png.png" alt="PCB Dimensions" width="700">
+
