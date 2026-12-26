@@ -20,21 +20,21 @@ Here are the datasheets for the main components on the board:
 
 ## PCB Layout
 
-<img src="Images/PCB-Traces.png.png" alt="PCB Traces" width="700">
+<img src="Images/PCB-Traces.png.png" alt="PCB Traces" width="900">
 
-### PCB Dimensions
+## PCB Dimensions
 
-<img src="Images/PCB-Dimensions.png.png" alt="PCB Dimensions" width="700">
+<img src="Images/PCB-Dimensions.png.png" alt="PCB Dimensions" width="900">
 
-<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="700">
+<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="900">
 
-### PCB 3D View
+## PCB 3D View
 
-<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="700">
+<img src="Images/PCB-Top_view.png.png" alt="PCB Top View" width="900">
 
-<img src="Images/PCB-Bottom_view.png.png" alt="PCB Bottom View" width="700">
+<img src="Images/PCB-Bottom_view.png.png" alt="PCB Bottom View" width="900">
 
-<img src="Images/PCB-Side_view.png.png" alt="PCB Side View" width="700">
+<img src="Images/PCB-Side_view.png.png" alt="PCB Side View" width="900">
 
-<img src="Images/PCB-Isometric_view.png.png" alt="PCB Isometric View" width="700">
+<img src="Images/PCB-Isometric_view.png.png" alt="PCB Isometric View" width="900">
 
